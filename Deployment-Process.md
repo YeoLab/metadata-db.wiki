@@ -4,6 +4,6 @@
 * `eb init`
 * type n when asked if you wish to continue with CodeCommit
 ## Deploy! 
-* `eb deploy metadatadb-env` you can add --staged at the end if you want to deploy branch you are testing, otherwise it will deploy master
+* `eb deploy metadatadb-env` you can add `--staged` at the end if you want to deploy branch you are testing, otherwise it will deploy master
 
 
