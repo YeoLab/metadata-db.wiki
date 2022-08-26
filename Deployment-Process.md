@@ -1,4 +1,4 @@
-## Activate virtual env in metadata-db dir:
+## Activate virtual env:
 * specifically for kat: `source myvenv/bin/activate`
 ## Setup (only need to do this once in the beginning):
 * `eb init`
